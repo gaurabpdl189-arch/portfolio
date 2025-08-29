@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    button { padding: 10px 20px; margin: 10px; cursor: pointer; background-color: #4CAF50; color: white; border: none; border-radius: 5px; }
+    button:hover { background-color: #45a049; }
+    #output { margin-top: 20px; font-weight: bold; color: #333; }
+  </style>
+</head>
+<body>
+  <h1>JavaScript Interactive Demo</h1>
+
+  <button id="clickBtn">Click Me!</button>
+  <button id="changeTextBtn">Change Text</button>
+
+  <p id="output">This text will change.</p>
+
+  <form id="demoForm">
+    <label for="name">Enter your name:</label>
+    <input type="text" id="name" placeholder="Your name here">
+    <button type="submit">Submit</button>
+  </form>
+
+  <script>
+    // Button click alert
+    const clickBtn = document.getElementById('clickBtn');
+    clickBtn.addEventListener('click', () => {
+      alert('Button clicked!');
+    });
+
+    // Change paragraph text
+    const changeTextBtn = document.getElementById('changeTextBtn');
+    const output = document.getElementById('output');
+    changeTextBtn.addEventListener('click', () => {
+      output.innerText = 'Text has been updated dynamically using JavaScript!';
+    });
+
+    // Form validation
+    const demoForm = document.getElementById('demoForm');
+    demoForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nameInput = document.getElementById('name').value;
+      if (nameInput.trim() === '') {
+        alert('Please enter your name.');
+      } else {
+        output.innerText = `Hello, ${nameInput}! Your form has been submitted successfully.`;
+      }
+    });
+  </script>
+</body>
+</html>

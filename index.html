@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>CET138 — ePortfolio | Gaurab Poudel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Professional ePortfolio showcasing HTML, CSS, Bootstrap and JavaScript expertise with modern UI design and interactive demos." />
+  <meta name="author" content="Gaurab Poudel" />
+  <meta name="theme-color" content="#3b82f6" />
+  <meta name="msapplication-TileColor" content="#3b82f6" />
+  
+  <!-- Preconnect to external domains -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Font loading with display swap for better performance -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="assets/css/main.css" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p>Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Progress Bar -->
+  <div id="progress-bar" class="progress-bar"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="header">
+    <div class="container nav">
+      <div class="brand">
+        <i class="fas fa-code"></i>
+        <span>CET138 ePortfolio</span>
+      </div>
+      <nav class="menu" aria-label="Primary navigation">
+        <a href="#about" class="nav-link active" data-section="about">
+          <i class="fas fa-user"></i>
+          <span>About</span>
+        </a>
+        <a href="#demos" class="nav-link" data-section="demos">
+          <i class="fas fa-laptop-code"></i>
+          <span>Demos</span>
+        </a>
+        <a href="#docs" class="nav-link" data-section="docs">
+          <i class="fas fa-file-pdf"></i>
+          <span>Documentation</span>
+        </a>
+      </nav>
+      <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero/About Section -->
+    <section id="about" class="hero-section">
+      <div class="hero-background">
+        <div class="animated-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+        </div>
+      </div>
+      <div class="container hero">
+        <div class="hero-content">
+          <div class="profile-section">
+            <div class="profile-image-container">
+              <img src="images/profile.jpg" alt="Gaurab Poudel" class="profile-image" id="profileImage">
+              <div class="profile-ring"></div>
+              <div class="status-indicator online"></div>
+            </div>
+            <div class="profile-info">
+              <h1 class="hero-title">
+                <span class="greeting">Hello, I'm</span>
+                <span class="name">Gaurab Poudel</span>
+                <span class="role">Web Developer & Student</span>
+              </h1>
+              <p class="hero-description">
+                This portfolio presents my understanding of <strong>HTML</strong>, <strong>CSS</strong>, the
+                <strong>Bootstrap</strong> framework, and <strong>JavaScript</strong>. Use the <strong>Try Demo</strong>
+                buttons to open each live example and explore these technologies in action.
+              </p>
+              <div class="hero-stats">
+                <div class="stat-item">
+                  <div class="stat-number" data-target="5">0</div>
+                  <div class="stat-label">Technologies</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number" data-target="4">0</div>
+                  <div class="stat-label">Demos</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number" data-target="100">0</div>
+                  <div class="stat-label">% Dedication</div>
+                </div>
+              </div>
+              <div class="hero-actions">
+                <a href="#demos" class="btn primary">
+                  <span>Explore Demos</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#docs" class="btn secondary">
+                  <i class="fas fa-download"></i>
+                  <span>View Docs</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-arrow"></div>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- Demo cards -->
+    <section id="demos" class="demos-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Interactive Demos</h2>
+          <p class="section-subtitle">Comprehensive demonstrations of web development fundamentals</p>
+          <div class="tech-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="html">HTML</button>
+            <button class="filter-btn" data-filter="css">CSS</button>
+            <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
+            <button class="filter-btn" data-filter="javascript">JavaScript</button>
+          </div>
+        </div>
+        
+        <div class="demos-grid" id="demosGrid">
+          <!-- HTML Demo -->
+          <article class="demo-card" data-category="html" data-demo="html">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <header class="card-header">
+                <div class="card-icon html-icon">
+                  <i class="fab fa-html5"></i>
+                </div>
+                <div class="card-title-section">
+                  <h3>HTML Demo</h3>
+                  <span class="tag tag-html">HTML5</span>
+                </div>
+                <div class="card-actions">
+                  <button class="action-btn" data-action="preview" title="Quick Preview">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                  <button class="action-btn" data-action="info" title="More Info">
+                    <i class="fas fa-info-circle"></i>
+                  </button>
+                </div>
+              </header>
+              
+              <div class="card-body">
+                <p class="card-description">
+                  Demonstrates fundamental HTML structure and semantic markup. Features a complete webpage with 
+                  proper document structure, semantic elements like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, 
+                  <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code>. Includes form elements, lists, 
+                  tables, and accessibility attributes for screen readers.
+                </p>
+                
+                <div class="card-features">
+                  <span class="feature-tag">Semantic Elements</span>
+                  <span class="feature-tag">Form Validation</span>
+                  <span class="feature-tag">Accessibility</span>
+                  <span class="feature-tag">Document Structure</span>
+                </div>
+                
+                <div class="card-footer">
+                  <div class="demo-stats">
+                    <span class="stat">
+                      <i class="fas fa-code"></i>
+                      <span class="stat-value">Clean Markup</span>
+                    </span>
+                    <span class="stat">
+                      <i class="fas fa-universal-access"></i>
+                      <span class="stat-value">WCAG Compliant</span>
+                    </span>
+                  </div>
+                  <a class="demo-btn" href="demos/html-demo.html" target="_blank" rel="noopener">
+                    <span>Try Demo</span>
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CSS Demo -->
+          <article class="demo-card" data-category="css" data-demo="css">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <header class="card-header">
+                <div class="card-icon css-icon">
+                  <i class="fab fa-css3-alt"></i>
+                </div>
+                <div class="card-title-section">
+                  <h3>CSS Demo</h3>
+                  <span class="tag tag-css">CSS3</span>
+                </div>
+                <div class="card-actions">
+                  <button class="action-btn" data-action="preview" title="Quick Preview">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                  <button class="action-btn" data-action="info" title="More Info">
+                    <i class="fas fa-info-circle"></i>
+                  </button>
+                </div>
+              </header>
+              
+              <div class="card-body">
+                <p class="card-description">
+                  Showcases modern CSS techniques including Flexbox and Grid layouts, CSS animations, 
+                  transitions, and responsive design principles. Features custom properties (CSS variables), 
+                  advanced selectors, pseudo-elements, and media queries for mobile-first responsive design.
+                </p>
+                
+                <div class="card-features">
+                  <span class="feature-tag">Flexbox & Grid</span>
+                  <span class="feature-tag">CSS Animations</span>
+                  <span class="feature-tag">Responsive Design</span>
+                  <span class="feature-tag">Custom Properties</span>
+                </div>
+                
+                <div class="card-footer">
+                  <div class="demo-stats">
+                    <span class="stat">
+                      <i class="fas fa-paint-brush"></i>
+                      <span class="stat-value">Modern CSS</span>
+                    </span>
+                    <span class="stat">
+                      <i class="fas fa-mobile-alt"></i>
+                      <span class="stat-value">Mobile First</span>
+                    </span>
+                  </div>
+                  <a class="demo-btn" href="demos/css-demo.html" target="_blank" rel="noopener">
+                    <span>Try Demo</span>
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bootstrap Demo -->
+          <article class="demo-card" data-category="bootstrap" data-demo="bootstrap">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <header class="card-header">
+                <div class="card-icon bootstrap-icon">
+                  <i class="fab fa-bootstrap"></i>
+                </div>
+                <div class="card-title-section">
+                  <h3>Bootstrap Demo</h3>
+                  <span class="tag tag-bootstrap">Bootstrap</span>
+                </div>
+                <div class="card-actions">
+                  <button class="action-btn" data-action="preview" title="Quick Preview">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                  <button class="action-btn" data-action="info" title="More Info">
+                    <i class="fas fa-info-circle"></i>
+                  </button>
+                </div>
+              </header>
+              
+              <div class="card-body">
+                <p class="card-description">
+                  Demonstrates Bootstrap's powerful framework capabilities including the 12-column grid system, 
+                  responsive utilities, pre-built components like cards, modals, and navigation bars. 
+                  Shows how to create professional layouts quickly using Bootstrap's utility classes and components.
+                </p>
+                
+                <div class="card-features">
+                  <span class="feature-tag">Grid System</span>
+                  <span class="feature-tag">Components</span>
+                  <span class="feature-tag">Utility Classes</span>
+                  <span class="feature-tag">Responsive</span>
+                </div>
+                
+                <div class="card-footer">
+                  <div class="demo-stats">
+                    <span class="stat">
+                      <i class="fas fa-th"></i>
+                      <span class="stat-value">Grid Layout</span>
+                    </span>
+                    <span class="stat">
+                      <i class="fas fa-puzzle-piece"></i>
+                      <span class="stat-value">Components</span>
+                    </span>
+                  </div>
+                  <a class="demo-btn" href="demos/bootstrap-demo.html" target="_blank" rel="noopener">
+                    <span>Try Demo</span>
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- JavaScript Demo -->
+          <article class="demo-card" data-category="javascript" data-demo="javascript">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <header class="card-header">
+                <div class="card-icon js-icon">
+                  <i class="fab fa-js-square"></i>
+                </div>
+                <div class="card-title-section">
+                  <h3>JavaScript Demo</h3>
+                  <span class="tag tag-js">JavaScript</span>
+                </div>
+                <div class="card-actions">
+                  <button class="action-btn" data-action="preview" title="Quick Preview">
+                    <i class="fas fa-eye"></i>
+                  </button>
+                  <button class="action-btn" data-action="info" title="More Info">
+                    <i class="fas fa-info-circle"></i>
+                  </button>
+                </div>
+              </header>
+              
+              <div class="card-body">
+                <p class="card-description">
+                  Interactive JavaScript application featuring DOM manipulation, event handling, and dynamic content updates. 
+                  Includes form validation, data processing, local storage implementation, and responsive user interactions 
+                  that demonstrate core JavaScript programming concepts and modern ES6+ features.
+                </p>
+                
+                <div class="card-features">
+                  <span class="feature-tag">DOM Manipulation</span>
+                  <span class="feature-tag">Event Handling</span>
+                  <span class="feature-tag">ES6+ Features</span>
+                  <span class="feature-tag">Form Validation</span>
+                </div>
+                
+                <div class="card-footer">
+                  <div class="demo-stats">
+                    <span class="stat">
+                      <i class="fas fa-calculator"></i>
+                      <span class="stat-value">Interactive</span>
+                    </span>
+                    <span class="stat">
+                      <i class="fas fa-cogs"></i>
+                      <span class="stat-value">Dynamic</span>
+                    </span>
+                  </div>
+                  <a class="demo-btn" href="demos/javascript-demo.html" target="_blank" rel="noopener">
+                    <span>Try Demo</span>
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Documentation Section -->
+    <section id="docs" class="docs-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Technical Documentation</h2>
+          <p class="section-subtitle">Comprehensive documentation and analysis for each technology</p>
+        </div>
+        
+        <div class="docs-grid">
+          <div class="doc-card main-doc">
+            <div class="doc-icon">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <h3>Full Stack Analysis</h3>
+            <p>Complete overview of all technologies and implementation strategies used in this portfolio.</p>
+            <div class="doc-actions">
+              <a href="pdf/full-stack-section.pdf" target="_blank" rel="noopener" class="doc-btn primary">
+                <i class="fas fa-eye"></i>
+                <span>View PDF</span>
+              </a>
+              <a href="pdf/full-stack-section.pdf" download class="doc-btn secondary">
+                <i class="fas fa-download"></i>
+                <span>Download</span>
+              </a>
+            </div>
+          </div>
+          
+          <div class="doc-list">
+            <div class="doc-item">
+              <div class="doc-info">
+                <i class="fab fa-html5 doc-tech-icon html-color"></i>
+                <div>
+                  <h4>HTML Documentation</h4>
+                  <p>Semantic structure and accessibility principles</p>
+                </div>
+              </div>
+              <a href="pdf/html-section.pdf" target="_blank" rel="noopener" class="doc-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            
+            <div class="doc-item">
+              <div class="doc-info">
+                <i class="fab fa-css3-alt doc-tech-icon css-color"></i>
+                <div>
+                  <h4>CSS Documentation</h4>
+                  <p>Modern styling techniques and responsive design</p>
+                </div>
+              </div>
+              <a href="pdf/css-section.pdf" target="_blank" rel="noopener" class="doc-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            
+            <div class="doc-item">
+              <div class="doc-info">
+                <i class="fab fa-bootstrap doc-tech-icon bootstrap-color"></i>
+                <div>
+                  <h4>Bootstrap Documentation</h4>
+                  <p>Framework utilization and component implementation</p>
+                </div>
+              </div>
+              <a href="pdf/bootstrap-section.pdf" target="_blank" rel="noopener" class="doc-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+            
+            <div class="doc-item">
+              <div class="doc-info">
+                <i class="fab fa-js-square doc-tech-icon js-color"></i>
+                <div>
+                  <h4>JavaScript Documentation</h4>
+                  <p>Interactive features and dynamic functionality</p>
+                </div>
+              </div>
+              <a href="pdf/javascript-section.pdf" target="_blank" rel="noopener" class="doc-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-left">
+          <div class="footer-brand">
+            <i class="fas fa-code"></i>
+            <span>CET138 ePortfolio</span>
+          </div>
+          <p>© <span id="year"></span> Created with passion by Gaurab Poudel</p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Demo Preview Modal -->
+  <div id="previewModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">Demo Preview</h3>
+        <button class="modal-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="previewFrame" src=""></iframe>
+      </div>
+      <div class="modal-footer">
+        <button class="btn secondary modal-close">Close</button>
+        <a id="openFullDemo" href="#" target="_blank" class="btn primary">Open Full Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load JavaScript with defer for better performance -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
